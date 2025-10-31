@@ -1,0 +1,26 @@
+[
+  {
+    "img": "image/customer1.jpg",
+    "name": "John Doe",
+    "stars": 5,
+    "comment": "The food is absolutely delicious and delivery is super fast!"
+  },
+  {
+    "img": "image/customer2.jpg",
+    "name": "Sarah Smith",
+    "stars": 4,
+    "comment": "Loved the service and quality of food!"
+  },
+  {
+    "img": "image/customer3.jpg",
+    "name": "Mike Johnson",
+    "stars": 5,
+    "comment": "Best food delivery app I have ever used!"
+  },
+  {
+    "img": "image/customer4.jpg",
+    "name": "Emma Wilson",
+    "stars": 4,
+    "comment": "Easy to order and the delivery was super quick!"
+  }
+]
